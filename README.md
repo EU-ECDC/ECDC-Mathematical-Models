@@ -13,4 +13,4 @@ currently empty, but is ready for models submitted to ECDC scenario hubs (e.g. R
 
 
 ## Contact
-For further information about our models and research, please contact us at [Modelling\@ecdc.europa.eu](mailto:Modelling@ecdc.europa.eu).
+For further information about our models and research, please contact us at [Modelling\@ecdc.europa.eu](mailto:European.Modelling.Hub@ecdc.europa.eu).
